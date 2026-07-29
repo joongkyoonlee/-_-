@@ -1,0 +1,6 @@
+{
+  "name": "AI 농작물 병해충 사진 진단 도우미",
+  "description": "농촌진흥청 직원과 농업인을 위한 AI 농작물 병해충 멀티모달 진단 및 전문가 상담 지원 서비스",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
